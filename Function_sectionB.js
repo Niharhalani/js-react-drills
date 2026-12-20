@@ -57,6 +57,7 @@ function changeDeptPure(list, id, newDept) {
 }
 
 //Q5
+//Calling the function here directly will run the function first and value will be passed in.
 function button(onClick) {
   console.log("clicked");
   onClick();
